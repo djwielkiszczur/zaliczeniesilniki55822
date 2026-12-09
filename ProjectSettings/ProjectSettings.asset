@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 30
-  productGUID: 6878cca8e5d10ec4998c59091a063bb7
+  productGUID: 4a0ca16dac7208448acc5dd47e074699
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
-  productName: gameunity
+  productName: Platformer2026
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -612,14 +612,14 @@ PlayerSettings:
   editorAssembliesCompatibilityLevel: 1
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: gameunity
+  metroPackageName: Platformer2026
   metroPackageVersion: 
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
   metroCertificateIssuer: 
   metroCertificateNotAfter: 0000000000000000
-  metroApplicationDescription: gameunity
+  metroApplicationDescription: Platformer2026
   wsaImages: {}
   metroTileShortName: 
   metroTileShowName: 0
@@ -690,11 +690,11 @@ PlayerSettings:
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
   enableDirectStorage: 0
-  cloudProjectId: 1289ec17-4a59-4f08-9efd-5a013379ca4f
+  cloudProjectId: 9db9399c-0dc6-40fb-84f6-d3831e8bf109
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: gameunity
-  organizationId: bunniwws
+  projectName: Platformer2026
+  organizationId: gawron10001
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}

@@ -14,9 +14,10 @@ public class InputDebug : MonoBehaviour
     {
         
     }
+
     void OnJump()
     {
-        Debug.Log("Pawel Jumper");
+        Debug.Log("Jump");
     }
 
     void OnMove(InputValue value)

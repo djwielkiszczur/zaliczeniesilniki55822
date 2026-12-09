@@ -4,12 +4,12 @@
     "maps": [
         {
             "name": "Move",
-            "id": "07d0e511-aa02-4b2e-a575-ae0836eb2c5f",
+            "id": "88364b5d-e856-4443-9efc-e17683ca1835",
             "actions": [
                 {
                     "name": "Jump",
                     "type": "Button",
-                    "id": "33f5e79e-5c21-44ca-9482-cfb71a1d1d91",
+                    "id": "01571f24-5a51-4a99-97a2-94690ffc3a9a",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -19,7 +19,7 @@
                 {
                     "name": "Move",
                     "type": "Value",
-                    "id": "87d17737-3518-4f9c-aee6-6be0428e0faa",
+                    "id": "65e0e733-8901-4fbd-ab13-d25e3a1ccf62",
                     "expectedControlType": "Vector2",
                     "processors": "",
                     "interactions": "",
@@ -30,7 +30,7 @@
             "bindings": [
                 {
                     "name": "",
-                    "id": "c0b7e8ea-dfdf-4190-bbe1-e82e76e72719",
+                    "id": "def4ed6f-8309-4be7-a217-a772dea742ad",
                     "path": "<Keyboard>/space",
                     "interactions": "",
                     "processors": "",
@@ -40,8 +40,19 @@
                     "isPartOfComposite": false
                 },
                 {
+                    "name": "",
+                    "id": "59a6a208-65b0-493b-accb-18875c0807eb",
+                    "path": "<Gamepad>/buttonSouth",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Jump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
                     "name": "2D Vector",
-                    "id": "a7f2951d-2fe9-40eb-80bb-a74381426a5c",
+                    "id": "77d8c3a2-46b7-4537-86db-28af2e334cfa",
                     "path": "2DVector",
                     "interactions": "",
                     "processors": "",
@@ -52,7 +63,7 @@
                 },
                 {
                     "name": "up",
-                    "id": "76ad2401-2e78-471b-805a-e7ce5fa4a9e1",
+                    "id": "3627f41b-8a15-4c56-8f60-12f09badbf89",
                     "path": "<Keyboard>/w",
                     "interactions": "",
                     "processors": "",
@@ -63,7 +74,7 @@
                 },
                 {
                     "name": "down",
-                    "id": "4fa34046-070d-48ca-a042-a0b0639625a0",
+                    "id": "d232d81e-2bf7-42fc-b982-cc1597d30a7c",
                     "path": "<Keyboard>/s",
                     "interactions": "",
                     "processors": "",
@@ -74,7 +85,7 @@
                 },
                 {
                     "name": "left",
-                    "id": "cbfb76d8-e6dd-4485-892b-65e980546b25",
+                    "id": "798b9ed2-2a16-4294-9299-44b955f116cd",
                     "path": "<Keyboard>/a",
                     "interactions": "",
                     "processors": "",
@@ -85,7 +96,7 @@
                 },
                 {
                     "name": "right",
-                    "id": "02a72ce2-683d-4ec7-9c50-f2fbd7cf5580",
+                    "id": "0d391431-914d-4abd-a0f1-32beffe5fcd9",
                     "path": "<Keyboard>/d",
                     "interactions": "",
                     "processors": "",
@@ -93,6 +104,17 @@
                     "action": "Move",
                     "isComposite": false,
                     "isPartOfComposite": true
+                },
+                {
+                    "name": "",
+                    "id": "d08f532b-db78-4fb8-bb53-eb4ece5014cb",
+                    "path": "<Gamepad>/leftStick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": false
                 }
             ]
         }
